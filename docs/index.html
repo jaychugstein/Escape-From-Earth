@@ -25,6 +25,7 @@ h1{font-family:var(--display);font-weight:400;font-size:clamp(18px,3.6vw,26px);m
 .screen{position:relative;width:100%;max-width:100%;aspect-ratio:2/1;background:#000;border-radius:4px;overflow:hidden}
 #canvas{position:absolute;inset:0;width:100%;height:100%;display:block;image-rendering:pixelated;outline:none}
 #canvas:focus-visible{box-shadow:0 0 0 2px var(--glow)}
+.load[hidden]{display:none}
 .load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);color:var(--dim);font-size:14px}
 /* on-screen gamepad under the screen: d-pad left, two buttons right, like the Arduboy */
 .pad{width:100%;max-width:820px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:6px;
@@ -49,7 +50,7 @@ kbd{font-family:var(--mono);font-size:12px;color:var(--ink);border:1px solid var
 
 <header>
   <h1>ESCAPE FROM EARTH</h1>
-  <span class="tag">Arduboy FX · by <b>jaychugstein</b></span>
+  <span class="tag">Arduboy FX game by Jay Chugstein</span>
 </header>
 
 <div class="bezel">
@@ -68,14 +69,14 @@ kbd{font-family:var(--mono);font-size:12px;color:var(--ink);border:1px solid var
     <button class="btn down" data-code="ArrowDown" data-key="ArrowDown" aria-label="Down">▼</button>
   </div>
   <div class="ab">
-    <button class="btn" data-code="KeyZ" data-key="z">SPIN<small>inner</small></button>
-    <button class="btn fire" data-code="KeyX" data-key="x">PROPEL<small>outer</small></button>
+    <button class="btn" data-code="KeyZ" data-key="z">A<small>spin</small></button>
+    <button class="btn fire" data-code="KeyX" data-key="x">B<small>propel</small></button>
   </div>
 </div>
 
 <div class="keys">
   <div><kbd>←</kbd><kbd>→</kbd> tilt / steer the saucer</div>
-  <div><kbd>X</kbd> propel (tap to hover)</div><div><kbd>Z</kbd> spin a quarter turn</div>
+  <div><kbd>B</kbd> propel (tap to hover)</div><div><kbd>A</kbd> spin a quarter turn</div>
 </div>
 <p class="note">This is the real Arduboy game running in the Ardens emulator (MIT, by Peter Brown). One long course, left to right: the farm, a train tunnel, a small town, a highway with fireworks, a carnival, downtown, the harbor, a cave, and Area 51, where the mothership waits with its bay open. Get close and its tractor beam pulls you in. Birds, planes, helicopters, balloons and a blimp fly along the top, so you can't just hug the ceiling. Touch anything and it's over. Points: 10 a metre, 500 a full 360, 2000 for a 720 without propel, 5000 for a 1080, and a bonus for time spent upside down. Escape for 5000 more, plus bonuses for a quick time and for saving propel. Tap the screen once if you don't hear sound.</p>
 
