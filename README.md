@@ -12,9 +12,12 @@ By **Jay Chugstein** (jaychugstein) · MIT License · Requires the FX flash chip
 ## Get it
 
 - **In your browser:** [play it now](https://jaychugstein.github.io/Escape-From-Earth/) (works on phones too)
-- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Escape-From-Earth/releases/latest)
+- **On your Arduboy, the easy way:** [open this page and click once](https://jaychugstein.github.io/Arduboy-Collection/). It puts all 15 of my games on an FX or FX-C, this one included, and replaces what's on there now
+- **Just this game, on an Arduboy FX-C** (USB-C socket): [download EscapeFromEarth-FX-C.arduboy](https://github.com/jaychugstein/Escape-From-Earth/raw/main/release/EscapeFromEarth-FX-C.arduboy)
+- **Just this game, on an Arduboy FX** (micro USB socket): get EscapeFromEarth.arduboy from [Releases](https://github.com/jaychugstein/Escape-From-Earth/releases/latest)
+- To put a download on, open the [Arduboy Web Flasher](https://bateske.github.io/ArduboyWebFlasher/) in Chrome or Edge and pick the file
 - **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
-- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
+- **All 15 of my games together:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 <img src="images/intro.png" width="49%"> <img src="images/screenshot1.png" width="49%">
 <img src="images/screenshot2.png" width="49%"> <img src="images/screenshot3.png" width="49%">
@@ -57,8 +60,8 @@ Escape fast enough for a medal: gold under 70 seconds, silver under 100, bronze 
 
 ## Install
 
-**Arduboy FX / FX-C:** load `release/EscapeFromEarth.hex` together with
-`release/EscapeFromEarth-fxdata.bin`, or the packaged `release/EscapeFromEarth.arduboy`, with
+**Arduboy FX:** load `release/EscapeFromEarth.hex` together with
+`release/EscapeFromEarth-fxdata.bin`, or the packaged `release/EscapeFromEarth.arduboy` (FX) or `release/EscapeFromEarth-FX-C.arduboy` (FX-C), with
 any FX-aware uploader (for example the Arduboy Cart Builder, or the Arduboy-Python-Utilities
 `uploader.py` + `fxdata-upload.py`).
 
